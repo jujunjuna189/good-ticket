@@ -1,0 +1,25 @@
+.wrapper{
+    box-sizing: border-box;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    margin: 0 auto;
+    min-height: 100vh;
+    height:100%;
+}
+.cursor-pointer{
+    cursor: pointer;
+}
+.hover-link:hover{
+    background-color: rgba(40, 42, 65, 0.021) !important;
+}
+.box-small{
+    padding: 5px;
+    padding-left: 15px;
+}
